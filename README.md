@@ -6,14 +6,15 @@
 
 Level <img src="https://img.shields.io/badge/28-ff4d6d?style=flat-square">
 
-<img src="https://img.shields.io/badge/🛡️%20NetSec%20Emblem-200%20XP-ff4d6d?style=flat-square&labelColor=2a0a14"> </td> </tr> <!-- ═══════════════ ARTWORK + SIDEBAR ═══════════════ --> <tr> <td valign="top" align="center"><img src="https://github.com/user-attachments/assets/294cebb1-15f4-4c4d-aab0-e6d6df6e6b97" width="300"><img src="https://github.com/user-attachments/assets/95ee61e4-f7dd-4ccb-aa4e-f30bb29e42b0" width="55"> </td> <td valign="top">
+<!-- ═══════════════ ARTWORK + SIDEBAR ═══════════════ --> 
+<tr> <td valign="top" align="center"><img src="https://github.com/user-attachments/assets/294cebb1-15f4-4c4d-aab0-e6d6df6e6b97" width="300"><img src="https://github.com/user-attachments/assets/95ee61e4-f7dd-4ccb-aa4e-f30bb29e42b0" width="55"> </td> <td valign="top">
 
 
 
 
 Side Tasks  3
 
-🚩 altria <sub>flag auto solver</sub>
-🤖 deskhelper <sub>AI integrated · on works</sub>
+🚩 altria <sub>flag auto solver</sub><br> 
+🤖 deskhelper <sub>AI integrated · on works</sub><br> 
 ⚙️ automation scripts
 

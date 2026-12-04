@@ -1,12 +1,14 @@
 <table> <!-- ═══════════════ HEADER ═══════════════ --> <tr> <td width="68%" valign="top"> <img src="https://github.com/user-attachments/assets/30aad2ed-e35d-4d3e-aff9-5f1faac5ad20" width="110" align="left">
 
- rei ▾<br>  <sub>BSIT NetSec · 3rd Year · 🇵🇭 Philippines</sub><br>  <img src="https://img.shields.io/badge/❯❯❯❯❯❯❯❯❯❯❯❯❯❯❯❯❯❯❯❯-2a0a14?style=flat-square&color=2a0a14&labelColor=2a0a14"><br>  <img src="https://img.shields.io/badge/❮❮❮❮❮❮❮❮❮❮❮❮❮❮❮❮❮❮❮❮-2a0a14?style=flat-square&color=2a0a14&labelColor=2a0a14">
+ rei ▾<br>  <sub>BSIT NetSec · 3rd Year · JP</sub><br>  <img src="https://img.shields.io/badge/❯❯❯❯❯❯❯❯❯❯❯❯❯❯❯❯❯❯❯❯-2a0a14?style=flat-square&color=2a0a14&labelColor=2a0a14"><br>  <img src="https://img.shields.io/badge/❮❮❮❮❮❮❮❮❮❮❮❮❮❮❮❮❮❮❮❮-2a0a14?style=flat-square&color=2a0a14&labelColor=2a0a14">
 
 </td> <td width="32%" valign="top">
 
 Level <img src="https://img.shields.io/badge/28-ff4d6d?style=flat-square">
 
-<img src="https://img.shields.io/badge/🛡️%20NetSec%20Emblem-200%20XP-ff4d6d?style=flat-square&labelColor=2a0a14"> </td> </tr> <!-- ═══════════════ ARTWORK + SIDEBAR ═══════════════ --> <tr> <td valign="top" align="center"> <img src="YOUR-LEFT-SLICE-LINK" width="55"><img src="YOUR-CENTER-SLICE-LINK" width="300"><img src="YOUR-RIGHT-SLICE-LINK" width="55"> </td> <td valign="top">
+<img src="https://img.shields.io/badge/🛡️%20NetSec%20Emblem-200%20XP-ff4d6d?style=flat-square&labelColor=2a0a14"> </td> </tr> <!-- ═══════════════ ARTWORK + SIDEBAR ═══════════════ --> <tr> <td valign="top" align="center"><img src="https://github.com/user-attachments/assets/294cebb1-15f4-4c4d-aab0-e6d6df6e6b97" width="300"><img src="https://github.com/user-attachments/assets/95ee61e4-f7dd-4ccb-aa4e-f30bb29e42b0" width="55"> </td> <td valign="top">
+
+
 
 🟢 Currently Online.
 
